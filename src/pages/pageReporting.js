@@ -161,7 +161,7 @@ const DivPageReporting = () => {
 
       return (
         d.getFullYear() === currentYear &&
-        d.getMonth() === currentMonthPrev -1
+        d.getMonth() === currentMonthPrev 
       );
     }).length;
 
@@ -296,7 +296,7 @@ const DivPageReporting = () => {
 
       return (
         d.getFullYear() === Number(year) &&
-        d.getMonth() + 1 === Number(month) - 1 &&
+        d.getMonth() + 1 === Number(month)  &&
         inc.service &&
         inc.mttr !== null &&
         inc.mttr !== undefined &&
