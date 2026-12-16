@@ -17,7 +17,7 @@ function DivPageGuideIncidents() {
   const [selectedMode, setSelectedMode] = useState("");
   const [selectedTypeIssue, setSelectedTypeIssue] = useState("");
 
-  const tabLibMode = ["Free", "Pull User", "Remote Control","Visual studio code"];
+ const tabLibMode = ["Free", "Pull User", "Remote Control","Visual studio code","Scade License","Visual C++","PSIM 2022"];
   const tabTypeIssue = ["Installation/Uninstallation", "Issue"];
 
   // Mise à jour provisoire
