@@ -7,6 +7,8 @@ import DivPageGuideIncidentsPullUserInstallation from './pageGuideIncidentsPullU
 import DivPageGuideIncidentsRemoteControlInstallation from './pageGuideIncidentsRemoteControlInstallation';
 import DivPageGuideIncidentsRemoteControlIssue from './pageGuideIncidentsRemoteControlIssue';
 import DivPageGuideIncidentsVSCodeInstallation from './pageGuideIncidentsVSCodeInstallation';
+import DivPageGuideIncidentsScadeLicense from './pageGuideIncidentsScadeLicense';
+import DivPageGuideIncidentsVisualCPlus from './pageGuideIncidentsVisualCPlus';
 
 function DivPageGuideIncidents() {
   const [draftMode, setDraftMode] = useState("");
@@ -93,6 +95,22 @@ function DivPageGuideIncidents() {
       (
         <DivPageGuideIncidentsVSCodeInstallation />
       )}
+
+      {selectedMode === "Scade License" && (selectedTypeIssue === "Installation/Uninstallation" || selectedTypeIssue === "Issue") && 
+      (
+        <DivPageGuideIncidentsScadeLicense />
+      )}
+
+       {selectedMode === "PSIM 2022" && (selectedTypeIssue === "Installation/Uninstallation" || selectedTypeIssue === "Issue") && 
+      (
+        <DivPageGuideIncidentsVSCodeInstallation />
+      )}
+
+       {selectedMode === "Visual C++" && (selectedTypeIssue === "Installation/Uninstallation" || selectedTypeIssue === "Issue") && 
+      (
+        <DivPageGuideIncidentsVisualCPlus />
+      )}
+
 
     </div>
   );
