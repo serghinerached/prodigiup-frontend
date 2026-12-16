@@ -38,7 +38,7 @@ function DivPageGuideIncidentsScadeLicense() {
 
 
   //-----
-   return  <div >
+   return  <div style={styles.divPageGuideRequests}>
     
               <table style={{marginTop:"10px"}}>
                 <tr>
